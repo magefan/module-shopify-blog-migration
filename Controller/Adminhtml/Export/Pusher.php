@@ -7,8 +7,9 @@ use Magento\Framework\Controller\Result\JsonFactory;
 use Magento\Framework\Serialize\Serializer\Json as JsonSerializer;
 use Magefan\ShopifyBlogExport\Model\ShopifyPusher;
 use Magefan\ShopifyBlogExport\Model\ShopifyMediaPusher;
+use Magento\Framework\App\Action\HttpPostActionInterface;
 
-class Pusher extends \Magento\Backend\App\Action
+class Pusher extends \Magento\Backend\App\Action implements HttpPostActionInterface
 {
     /**
      * @var JsonFactory

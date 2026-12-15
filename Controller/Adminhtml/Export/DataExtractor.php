@@ -7,8 +7,9 @@ use Magento\Framework\Controller\Result\JsonFactory;
 use Magento\Store\Model\App\Emulation;
 use Magento\Store\Model\StoreManagerInterface;
 use Magento\Framework\App\Area;
+use Magento\Framework\App\Action\HttpGetActionInterface;
 
-class DataExtractor extends \Magento\Backend\App\Action
+class DataExtractor extends \Magento\Backend\App\Action implements HttpGetActionInterface
 {
     /**
      * @var JsonFactory

@@ -10,7 +10,9 @@ declare(strict_types=1);
 
 namespace Magefan\ShopifyBlogExport\Controller\Adminhtml\Export;
 
-class Index extends \Magento\Backend\App\Action
+use Magento\Framework\App\Action\HttpGetActionInterface;
+
+class Index extends \Magento\Backend\App\Action implements HttpGetActionInterface
 {
     /**
      * Start available export execute
