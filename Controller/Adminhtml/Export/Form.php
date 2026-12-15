@@ -11,11 +11,12 @@ declare(strict_types=1);
 namespace Magefan\ShopifyBlogExport\Controller\Adminhtml\Export;
 
 use Magento\Framework\Exception\LocalizedException;
+use Magento\Framework\App\Action\HttpGetActionInterface;
 
 /**
  * Shopify Blog prepare export controller
  */
-class Form extends \Magento\Backend\App\Action
+class Form extends \Magento\Backend\App\Action implements HttpGetActionInterface
 {
     /**
      * Prepare export

@@ -8,10 +8,12 @@
 
 namespace Magefan\ShopifyBlogExport\Controller\Adminhtml\Export;
 
+use Magento\Framework\App\Action\HttpPostActionInterface;
+
 /**
  * Run export controller
  */
-class Run extends \Magento\Backend\App\Action
+class Run extends \Magento\Backend\App\Action implements HttpPostActionInterface
 {
     /**
      * Run export
